@@ -1,0 +1,23 @@
+# Donnees brutes et fichiers generes
+data/*.csv
+models/
+*.joblib
+
+# Python
+__pycache__/
+*.py[cod]
+*$py.class
+*.so
+.Python
+env/
+venv/
+.venv/
+
+# Jupyter / Colab
+.ipynb_checkpoints/
+
+# Systeme / Editeurs
+.DS_Store
+Thumbs.db
+.vscode/
+.idea/
