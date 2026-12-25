@@ -31,3 +31,17 @@ projet-mlops-accidents/
 ├── .gitignore
 ├── requirements.txt
 └── README.md
+
+Résultats (HistGradientBoostingClassifier)
+Sur le jeu de test du pipeline (23 904 observations) :
+
+ROC-AUC : 0.8989
+
+Accuracy : 0.8129
+
+F1 macro : 0.8129
+
+Les variables les plus importantes (permutation importance) sont catv (catégorie de véhicule) et obsm (obstacle mobile heurté).
+
+Piste d'amélioration
+Tester la réintégration des variables environnementales retirées lors du nettoyage initial (obs, atm, surf, plan).
